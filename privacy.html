@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Tempo</title>
+<meta name="description" content="Privacy Policy for the Tempo ADHD coaching app.">
+<meta name="theme-color" content="#080B0F">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23080B0F'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='13' font-weight='700' fill='%2339FF8F' text-anchor='middle'%3ET%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --bg0:#080B0F; --bg1:#0E1318; --bg2:#161D25; --bg3:#1E2730;
+  --green:#39FF8F; --green-dim:#1A7A45; --green-muted:#0D3D23;
+  --cyan:#38CFD9; --red:#FF5370;
+  --text:#F0F4F8; --text2:#8A9BB0; --text3:#4A5568;
+  --border:#1E2730; --border-bright:#2D3F52;
+  --mono:'Space Mono',monospace; --sans:'Space Grotesk',system-ui,sans-serif;
+}
+html { scroll-behavior: smooth; }
+body { background:var(--bg0); color:var(--text); font-family:var(--sans); font-size:16px; line-height:1.7; -webkit-font-smoothing:antialiased; }
+body::before { content:''; position:fixed; inset:0; background-image:radial-gradient(rgba(57,255,143,0.04) 1px,transparent 1px); background-size:32px 32px; pointer-events:none; z-index:0; }
+
+nav { position:fixed; top:0; left:0; right:0; z-index:100; display:flex; align-items:center; justify-content:space-between; padding:0 2.5rem; height:60px; background:rgba(8,11,15,.9); backdrop-filter:blur(16px); border-bottom:1px solid rgba(30,39,48,.8); }
+.nav-logo { font-family:var(--mono); font-size:15px; font-weight:700; color:var(--text); text-decoration:none; letter-spacing:.5px; }
+.nav-logo span { color:var(--green); }
+.nav-back { font-size:13px; color:var(--text2); text-decoration:none; transition:color .2s; }
+.nav-back:hover { color:var(--green); }
+
+main { position:relative; z-index:1; max-width:760px; margin:0 auto; padding:100px 2rem 80px; }
+
+.page-label { font-family:var(--mono); font-size:11px; color:var(--green); letter-spacing:2px; text-transform:uppercase; margin-bottom:1rem; }
+h1 { font-family:var(--mono); font-size:clamp(1.6rem,4vw,2.4rem); font-weight:700; color:var(--text); margin-bottom:.5rem; }
+.updated { font-size:13px; color:var(--text3); margin-bottom:3rem; }
+
+.tldr { background:var(--green-muted); border:1px solid var(--green-dim); border-radius:10px; padding:1.5rem 1.75rem; margin-bottom:3rem; }
+.tldr-label { font-family:var(--mono); font-size:11px; color:var(--green); letter-spacing:2px; text-transform:uppercase; margin-bottom:.75rem; }
+.tldr p { color:var(--text); font-size:15px; line-height:1.65; }
+.tldr p + p { margin-top:.6rem; }
+
+section { margin-bottom:3rem; }
+h2 { font-family:var(--mono); font-size:14px; font-weight:700; color:var(--green); letter-spacing:1px; text-transform:uppercase; margin-bottom:1.25rem; padding-bottom:.5rem; border-bottom:1px solid var(--border); }
+p { color:var(--text2); margin-bottom:1rem; }
+p:last-child { margin-bottom:0; }
+strong { color:var(--text); font-weight:600; }
+a { color:var(--cyan); text-decoration:none; }
+a:hover { text-decoration:underline; }
+
+.data-table { width:100%; border-collapse:collapse; margin-bottom:1rem; font-size:14px; }
+.data-table th { font-family:var(--mono); font-size:11px; color:var(--green); letter-spacing:1px; text-transform:uppercase; text-align:left; padding:.6rem 1rem .6rem 0; border-bottom:1px solid var(--border-bright); font-weight:700; }
+.data-table td { padding:.75rem 1rem .75rem 0; border-bottom:1px solid var(--border); color:var(--text2); vertical-align:top; }
+.data-table td:first-child { color:var(--text); font-weight:500; white-space:nowrap; padding-right:1.5rem; }
+.badge { display:inline-block; font-family:var(--mono); font-size:10px; letter-spacing:.5px; padding:2px 7px; border-radius:4px; font-weight:700; }
+.badge-ondevice { background:var(--green-muted); color:var(--green); border:1px solid var(--green-dim); }
+.badge-thirdparty { background:rgba(56,207,217,.08); color:var(--cyan); border:1px solid rgba(56,207,217,.25); }
+
+.callout { background:var(--bg1); border:1px solid var(--border-bright); border-left:3px solid var(--green); border-radius:8px; padding:1.25rem 1.5rem; margin-bottom:1rem; }
+.callout p { margin:0; color:var(--text); font-size:15px; }
+.callout-warn { border-left-color:var(--cyan); }
+.callout-warn p { color:var(--text); }
+
+ul { color:var(--text2); padding-left:1.25rem; margin-bottom:1rem; }
+ul li { margin-bottom:.4rem; }
+ul li::marker { color:var(--green); }
+
+footer { position:relative; z-index:1; text-align:center; padding:2rem; border-top:1px solid var(--border); }
+footer p { font-size:13px; color:var(--text3); }
+footer a { color:var(--text2); }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="/" class="nav-logo"><span>tempo</span></a>
+  <a href="/" class="nav-back">← Back to site</a>
+</nav>
+
+<main>
+  <p class="page-label">Legal</p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: June 2026 &nbsp;·&nbsp; Effective immediately</p>
+
+  <div class="tldr">
+    <p class="tldr-label">The short version</p>
+    <p><strong>Your personal data never leaves your phone</strong> — except when you speak to Tempo, in which case your message and a summary of your app context is sent to Anthropic's Claude API. There is no developer server.</p>
+    <p>Voice recognition, text-to-speech, and all thought/task/goal storage happen entirely on-device. We collect no analytics, no crash data, and serve no advertising.</p>
+  </div>
+
+  <!-- ── 1. Who we are ── -->
+  <section>
+    <h2>1. Who We Are</h2>
+    <p>Tempo is an Android application built by <strong>Jonathon Gammage</strong> ("we", "us", "our"). It is an AI-powered ADHD and AuDHD coaching assistant designed to run primarily on your device.</p>
+    <p>Contact: <a href="mailto:jonathongammage@gmail.com">jonathongammage@gmail.com</a></p>
+  </section>
+
+  <!-- ── 2. What data the app uses ── -->
+  <section>
+    <h2>2. Data the App Accesses</h2>
+    <p>The table below lists every category of personal data the app works with, where it is stored, and whether it ever leaves your device.</p>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Data type</th>
+          <th>What it is</th>
+          <th>Where it goes</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Voice audio</td>
+          <td>Microphone recordings for wake-word detection and speech-to-text</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>Conversation text</td>
+          <td>What you say to Tempo (after STT converts audio to text), plus a summary of your tasks, notes, mood, and goals sent as context</td>
+          <td><span class="badge badge-thirdparty">Anthropic API</span></td>
+        </tr>
+        <tr>
+          <td>Tasks &amp; schedule</td>
+          <td>Task titles, dates, times, completion status</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>Goals &amp; milestones</td>
+          <td>Goals you set, milestone progress, AI-generated plans</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>Notes &amp; thoughts</td>
+          <td>Voice-captured thoughts, manually saved notes, passively captured ideas</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>Mood &amp; energy</td>
+          <td>Daily check-in scores (1–5 sliders for mood, energy, stress, sleep)</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>Relationship notes</td>
+          <td>Names and social context you enter to help Tempo give relevant support</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>Fitness &amp; nutrition</td>
+          <td>Workout plans, meal plans, dietary preferences you enter</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>Financial summaries</td>
+          <td>If you import a bank CSV, only monthly spending averages are stored — raw transactions are never persisted</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>App usage data</td>
+          <td>Which apps are in the foreground, used to detect distraction patterns</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>Notifications</td>
+          <td>Notification content read to give Tempo real-world context (e.g. upcoming calendar alerts)</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>Calendar</td>
+          <td>Events read/written to sync tasks with your calendar</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+        <tr>
+          <td>Anthropic API key</td>
+          <td>If you choose to provide your own Anthropic API key, it is stored in local app storage and used in place of the bundled developer access</td>
+          <td><span class="badge badge-ondevice">On-device only</span> — sent only to Anthropic's API endpoint on your behalf</td>
+        </tr>
+        <tr>
+          <td>XP &amp; progress stats</td>
+          <td>Points, level, streaks, completion counts</td>
+          <td><span class="badge badge-ondevice">On-device only</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ── 3. The Claude API ── -->
+  <section>
+    <h2>3. The Anthropic Claude API — Read This</h2>
+
+    <div class="callout callout-warn">
+      <p>When you speak to Tempo, your words (converted to text) and a summary of your app data are sent to <strong>Anthropic's Claude API</strong> to generate Tempo's response. This is the only point at which any data leaves your device.</p>
+    </div>
+
+    <p>Here is exactly what is included in each API call:</p>
+    <ul>
+      <li>The text of what you just said</li>
+      <li>Your current task list (titles, dates, status)</li>
+      <li>Recent notes and captured thoughts</li>
+      <li>Your mood and energy check-in (if logged today)</li>
+      <li>Your goals context</li>
+      <li>Your name and support-style preferences (if set)</li>
+      <li>The current date and time</li>
+    </ul>
+
+    <p><strong>How API access works.</strong> The app includes bundled API access to Anthropic's Claude, covered by your subscription. You can optionally provide your own Anthropic API key in settings — if you do, it is stored locally on your device and used for your API calls instead of the bundled access. Either way, the developer never receives the content of your conversations with Tempo.</p>
+
+    <p>Anthropic's handling of data sent through their API is governed by <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">Anthropic's Privacy Policy</a>. By default, Anthropic does not use API data to train their models. We recommend reviewing their policy directly.</p>
+  </section>
+
+  <!-- ── 4. Permissions ── -->
+  <section>
+    <h2>4. Android Permissions and Why We Need Them</h2>
+
+    <table class="data-table">
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Why it's needed</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>RECORD_AUDIO</td>
+          <td>Always-on wake-word detection ("Hey Tempo") and speech-to-text. All processing is on-device.</td>
+        </tr>
+        <tr>
+          <td>MODIFY_AUDIO_SETTINGS</td>
+          <td>Manages audio focus so Tempo's voice and your device audio don't conflict.</td>
+        </tr>
+        <tr>
+          <td>FOREGROUND_SERVICE / FOREGROUND_SERVICE_MICROPHONE</td>
+          <td>Keeps the wake-word listener running when the screen is off.</td>
+        </tr>
+        <tr>
+          <td>POST_NOTIFICATIONS</td>
+          <td>Task reminders and scheduled nudges.</td>
+        </tr>
+        <tr>
+          <td>SCHEDULE_EXACT_ALARM / USE_EXACT_ALARM</td>
+          <td>Delivers task reminders at the precise time you scheduled them.</td>
+        </tr>
+        <tr>
+          <td>RECEIVE_BOOT_COMPLETED</td>
+          <td>Restarts the wake-word service after a phone reboot so Tempo is ready without you opening the app.</td>
+        </tr>
+        <tr>
+          <td>WAKE_LOCK</td>
+          <td>Keeps audio playing during body-double or sleep-sound sessions when the screen turns off.</td>
+        </tr>
+        <tr>
+          <td>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</td>
+          <td>Prevents Android from killing the always-on wake-word listener. Without this, Tempo stops hearing you after a few minutes of screen-off time.</td>
+        </tr>
+        <tr>
+          <td>PACKAGE_USAGE_STATS</td>
+          <td>Detects when you open distracting apps during focus sessions so Tempo can gently intervene. Never leaves the device.</td>
+        </tr>
+        <tr>
+          <td>BIND_NOTIFICATION_LISTENER_SERVICE</td>
+          <td>Lets Tempo read notification titles to give relevant real-world context (e.g. "You have a calendar alert in 10 minutes"). Content never leaves the device.</td>
+        </tr>
+        <tr>
+          <td>READ_CALENDAR / WRITE_CALENDAR</td>
+          <td>Syncs your tasks with your device calendar so they appear alongside other events.</td>
+        </tr>
+        <tr>
+          <td>READ_CALL_LOG</td>
+          <td>Used to help Tempo understand social context (e.g. recent calls with people in your relationship notes). Never leaves the device.</td>
+        </tr>
+        <tr>
+          <td>BLUETOOTH / BLUETOOTH_CONNECT / BLUETOOTH_SCAN</td>
+          <td>Connects to the optional Tempo wearable patch via Bluetooth Low Energy.</td>
+        </tr>
+        <tr>
+          <td>USE_BIOMETRIC</td>
+          <td>Optional biometric lock for the app.</td>
+        </tr>
+        <tr>
+          <td>READ_MEDIA_IMAGES</td>
+          <td>Lets you set a custom background wallpaper within the app.</td>
+        </tr>
+        <tr>
+          <td>VIBRATE</td>
+          <td>Haptic feedback for notifications and interactions.</td>
+        </tr>
+        <tr>
+          <td>INTERNET</td>
+          <td>Required only for Claude API calls when Tempo generates a response.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ── 4b. Email marketing ── -->
+  <section>
+    <h2>4a. Email Marketing (Optional)</h2>
+    <p>During the initial app setup, you are given the option to provide your email address to receive updates about new features and products. <strong>This is entirely optional</strong> — skipping it has no effect on the app.</p>
+    <p>If you choose to subscribe:</p>
+    <ul>
+      <li>Your email address is sent to <strong>Klaviyo</strong>, our email marketing platform</li>
+      <li>Your first name (if you entered one during setup) is included to personalise messages</li>
+      <li>We will only contact you about Tempo updates, new features, and related products</li>
+      <li>Every email contains an unsubscribe link — you can opt out at any time</li>
+    </ul>
+    <p>Klaviyo's handling of your email address is governed by <a href="https://www.klaviyo.com/legal/privacy-notice" target="_blank" rel="noopener">Klaviyo's Privacy Notice</a>.</p>
+    <p>To request removal from our mailing list, email <a href="mailto:jonathongammage@gmail.com">jonathongammage@gmail.com</a> or use the unsubscribe link in any email we send.</p>
+  </section>
+
+  <!-- ── 5. Data storage ── -->
+  <section>
+    <h2>5. How and Where Your Data Is Stored</h2>
+    <p>All personal data — tasks, goals, notes, mood logs, health data, relationship notes, and settings — is stored in your device's private app storage using Android's standard local storage. It is not backed up to any cloud service by the developer.</p>
+    <p>If you have enabled Google's automatic app data backup in your Android settings, Android may back up certain app data to your Google account under Android's own backup system. This is governed by <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>, not ours.</p>
+    <p><strong>No developer server exists.</strong> There is no backend, no database, no analytics pipeline. The developer has no technical ability to access your data.</p>
+  </section>
+
+  <!-- ── 6. What we don't do ── -->
+  <section>
+    <h2>6. What We Do Not Do</h2>
+    <ul>
+      <li>We do not collect analytics or usage statistics</li>
+      <li>We do not collect crash reports or error logs from your device</li>
+      <li>We do not serve advertising of any kind</li>
+      <li>We do not sell, rent, or share your data with any third party (other than your own API calls to Anthropic)</li>
+      <li>We do not store voice recordings — audio is processed on-device in real time and discarded</li>
+      <li>We do not require account registration</li>
+    </ul>
+  </section>
+
+  <!-- ── 7. Retention ── -->
+  <section>
+    <h2>7. Data Retention and Deletion</h2>
+    <p>Your data persists on your device until you delete it. You can:</p>
+    <ul>
+      <li>Delete individual tasks, notes, goals, or entries from within the app</li>
+      <li>Clear all app data via Android Settings → Apps → Tempo → Storage → Clear Data</li>
+      <li>Uninstall the app, which removes all locally stored data from your device</li>
+    </ul>
+    <p>Because the developer has no copy of your data, we cannot retrieve or delete it on your behalf — deletion is entirely within your control.</p>
+  </section>
+
+  <!-- ── 8. Children ── -->
+  <section>
+    <h2>8. Children's Privacy</h2>
+    <p>Tempo is intended for users aged <strong>13 and over</strong>. The app handles sensitive personal health and wellbeing data and involves an AI coaching relationship that is most appropriate for teenagers and adults. We do not knowingly collect personal information from children under 13.</p>
+    <p>If you are a parent or guardian and believe your child under 13 is using the app, please contact us and we will assist with removal of any data.</p>
+  </section>
+
+  <!-- ── 9. Your rights ── -->
+  <section>
+    <h2>9. Your Rights</h2>
+    <p>Because your data is stored only on your own device and we hold no copy of it, you have complete control by design:</p>
+    <ul>
+      <li><strong>Access</strong> — all your data is readable within the app</li>
+      <li><strong>Correction</strong> — edit or update anything within the app</li>
+      <li><strong>Deletion</strong> — delete any data or clear everything via Android's app storage settings</li>
+      <li><strong>Portability</strong> — your data is stored in standard formats on your device</li>
+    </ul>
+    <p>If you have questions about data related to your Anthropic API usage, contact Anthropic directly at <a href="https://www.anthropic.com/privacy" target="_blank" rel="noopener">anthropic.com/privacy</a>.</p>
+  </section>
+
+  <!-- ── 10. Changes ── -->
+  <section>
+    <h2>10. Changes to This Policy</h2>
+    <p>If we make material changes to this policy — particularly around any new data flows — we will update the "Last updated" date at the top of this page and note the change in the app's update release notes on Google Play.</p>
+    <p>Continued use of the app after a policy update constitutes acceptance of the updated terms.</p>
+  </section>
+
+  <!-- ── 11. Contact ── -->
+  <section>
+    <h2>11. Contact</h2>
+    <p>Questions about this policy or your data:</p>
+    <p><strong>Jonathon Gammage</strong><br>
+    <a href="mailto:jonathongammage@gmail.com">jonathongammage@gmail.com</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Tempo &nbsp;·&nbsp; <a href="mailto:jonathongammage@gmail.com">Contact</a></p>
+</footer>
+
+</body>
+</html>
